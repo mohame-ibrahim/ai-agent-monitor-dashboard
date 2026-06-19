@@ -1,0 +1,22 @@
+{
+  "name": "mi-dashboard",
+  "version": "1.0.0",
+  "description": "MI Dashboard — real-time agent operations dashboard for Claude Code",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "dev:full": "concurrently \"nodemon server.js\" \"npm --prefix client run dev\""
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "nodemon": "^3.1.0"
+  }
+}
