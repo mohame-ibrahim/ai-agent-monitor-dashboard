@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Reads Claude Code hook payload from stdin, POSTs to Skai server.
+// Reads Claude Code hook payload from stdin, POSTs to MI Dashboard server.
 // Usage: node hook-handler.js <HookEventName>
 // Claude Code passes hook data as JSON on stdin.
 
@@ -8,7 +8,7 @@
 const http = require("http");
 
 const eventName = process.argv[2] || "Unknown";
-const SKAI_PORT = process.env.SKAI_PORT || "3001";
+const SKAI_PORT = process.env.PORT || "3001";
 
 let body = "";
 process.stdin.on("data", (chunk) => { body += chunk; });
